@@ -86,18 +86,6 @@ spec:
     - port: 1433
       targetPort: 1433
    nodePort: 30001
-
-
-
-
-
-
-
-A
-A
-A
-
-A
-C
   selector:
     app: sql-server
+
